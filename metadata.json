@@ -1,0 +1,6 @@
+{
+  "name": "AutoAdz",
+  "description": "Smart Auto-Rickshaw Advertising Platform with live tracking and AI insights",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
